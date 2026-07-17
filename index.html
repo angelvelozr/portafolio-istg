@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="noise-overlay"></div>
+    
+    <nav class="nav" id="nav">
+        <div class="nav-logo">A.</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#proyectos">Proyectos</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#sobre-mi">Sobre mí</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <button class="nav-cart-btn" id="cartBtn" aria-label="Abrir carrito">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span class="cart-badge" id="cartBadge" hidden>0</span>
+        </button>
+        <div class="nav-menu-btn" id="menuBtn">
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-tag" data-animate="fade-up">Desarrollador & Diseñador</div>
+            <h1 class="hero-title" data-animate="fade-up" data-delay="0.1">
+                Creo experiencias<br>
+                <em>digitales</em> que<br>
+                perduran
+            </h1>
+            <p class="hero-description" data-animate="fade-up" data-delay="0.2">
+                Diseño y desarrollo productos digitales con atención al detalle, 
+                rendimiento y estética.
+            </p>
+            <div class="hero-actions" data-animate="fade-up" data-delay="0.3">
+                <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+                <a href="#contacto" class="btn btn-secondary">Contactar</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-shapes">
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+                <div class="shape shape-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects" id="proyectos">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-number">01</span>
+                <h2 class="section-title">Proyectos<br><em>seleccionados</em></h2>
+            </div>
+            
+            <div class="projects-grid">
+                <article class="project-card" data-animate="fade-up" data-delay="0.1">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);">
+                            <span class="project-icon">E</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">E-commerce</span>
+                            <span class="project-year">2025</span>
+                        </div>
+                        <h3 class="project-title">Tienda Online</h3>
+                        <p class="project-description">
+                            Plataforma de comercio electrónico con pagos integrados y panel de administración.
+                        </p>
+                        <a href="#" class="project-link">Ver caso de estudio →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-animate="fade-up" data-delay="0.2">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #4ecdc4 0%, #44bd9e 100%);">
+                            <span class="project-icon">D</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Dashboard</span>
+                            <span class="project-year">2025</span>
+                        </div>
+                        <h3 class="project-title">Analytics Pro</h3>
+                        <p class="project-description">
+                            Panel de análisis en tiempo real con visualizaciones interactivas y reportes.
+                        </p>
+                        <a href="#" class="project-link">Ver caso de estudio →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-animate="fade-up" data-delay="0.3">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 100%);">
+                            <span class="project-icon">A</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">App Móvil</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3 class="project-title">TaskFlow</h3>
+                        <p class="project-description">
+                            Aplicación de productividad con gestión de proyectos y colaboración en equipo.
+                        </p>
+                        <a href="#" class="project-link">Ver caso de estudio →</a>
+                    </div>
+                </article>
+
+                <article class="project-card" data-animate="fade-up" data-delay="0.4">
+                    <div class="project-image">
+                        <div class="project-placeholder" style="background: linear-gradient(135deg, #fdcb6e 0%, #f39c12 100%);">
+                            <span class="project-icon">M</span>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Web App</span>
+                            <span class="project-year">2024</span>
+                        </div>
+                        <h3 class="project-title">MediaHub</h3>
+                        <p class="project-description">
+                            Plataforma de gestión de contenido multimedia con streaming integrado.
+                        </p>
+                        <a href="#" class="project-link">Ver caso de estudio →</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-number">02</span>
+                <h2 class="section-title">Servicios<br><em>a medida</em></h2>
+            </div>
+
+            <div class="services-grid" id="servicesGrid">
+                <article class="service-card" data-animate="fade-up" data-delay="0.1">
+                    <div class="service-image">
+                        <div class="service-placeholder" style="background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);">
+                            <span class="service-icon">L</span>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-meta">
+                            <span class="service-tag">Web</span>
+                            <span class="service-price">$400</span>
+                        </div>
+                        <h3 class="service-title">Landing Page</h3>
+                        <p class="service-description">
+                            Página de aterrizaje de alta conversión, diseñada a medida y optimizada para tu marca.
+                        </p>
+                        <button type="button" class="btn btn-primary add-to-cart" data-service="landing">Agregar al carrito</button>
+                    </div>
+                </article>
+
+                <article class="service-card" data-animate="fade-up" data-delay="0.2">
+                    <div class="service-image">
+                        <div class="service-placeholder" style="background: linear-gradient(135deg, #4ecdc4 0%, #44bd9e 100%);">
+                            <span class="service-icon">C</span>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-meta">
+                            <span class="service-tag">Web</span>
+                            <span class="service-price">$1,200</span>
+                        </div>
+                        <h3 class="service-title">Web Corporativa</h3>
+                        <p class="service-description">
+                            Sitio institucional con múltiples secciones, blog y panel de contenidos editable.
+                        </p>
+                        <button type="button" class="btn btn-primary add-to-cart" data-service="corporativa">Agregar al carrito</button>
+                    </div>
+                </article>
+
+                <article class="service-card" data-animate="fade-up" data-delay="0.3">
+                    <div class="service-image">
+                        <div class="service-placeholder" style="background: linear-gradient(135deg, #a29bfe 0%, #6c5ce7 100%);">
+                            <span class="service-icon">E</span>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-meta">
+                            <span class="service-tag">Tienda</span>
+                            <span class="service-price">$2,500</span>
+                        </div>
+                        <h3 class="service-title">E-commerce</h3>
+                        <p class="service-description">
+                            Tienda en línea completa con catálogo, pagos y gestión de pedidos.
+                        </p>
+                        <button type="button" class="btn btn-primary add-to-cart" data-service="ecommerce">Agregar al carrito</button>
+                    </div>
+                </article>
+
+                <article class="service-card" data-animate="fade-up" data-delay="0.4">
+                    <div class="service-image">
+                        <div class="service-placeholder" style="background: linear-gradient(135deg, #fdcb6e 0%, #f39c12 100%);">
+                            <span class="service-icon">A</span>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-meta">
+                            <span class="service-tag">App</span>
+                            <span class="service-price">$3,500</span>
+                        </div>
+                        <h3 class="service-title">App Web a Medida</h3>
+                        <p class="service-description">
+                            Aplicación web personalizada con la funcionalidad exacta que tu negocio necesita.
+                        </p>
+                        <button type="button" class="btn btn-primary add-to-cart" data-service="appweb">Agregar al carrito</button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="sobre-mi">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-number">03</span>
+                <h2 class="section-title">Sobre<br><em>mí</em></h2>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text" data-animate="fade-up" data-delay="0.1">
+                    <p class="about-lead">
+                        Soy un desarrollador apasionado por crear experiencias digitales 
+                        que combinan funcionalidad y belleza.
+                    </p>
+                    <p>
+                        Con más de 5 años de experiencia en desarrollo web, me especializo en 
+                        crear aplicaciones modernas y escalables. Mi enfoque se centra en 
+                        escribir código limpio, mantener buenas prácticas y entregar productos 
+                        de alta calidad.
+                    </p>
+                    <p>
+                        Cuando no estoy programando, me encontrarás explorando nuevas tecnologías, 
+                        contribuyendo a proyectos open source o disfrutando de un buen café.
+                    </p>
+                </div>
+                
+                <div class="about-skills" data-animate="fade-up" data-delay="0.2">
+                    <h3 class="skills-title">Tecnologías</h3>
+                    <div class="skills-grid">
+                        <div class="skill-item">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-level">Avanzado</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">React</span>
+                            <span class="skill-level">Avanzado</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">Node.js</span>
+                            <span class="skill-level">Intermedio</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">TypeScript</span>
+                            <span class="skill-level">Avanzado</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS/Sass</span>
+                            <span class="skill-level">Avanzado</span>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">PostgreSQL</span>
+                            <span class="skill-level">Intermedio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-number">04</span>
+                <h2 class="section-title">Trabajemos<br><em>juntos</em></h2>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info" data-animate="fade-up" data-delay="0.1">
+                    <p class="contact-lead">
+                        ¿Tienes un proyecto en mente? Me encantaría escuchar sobre ello.
+                    </p>
+                    <a href="mailto:tu@email.com" class="contact-email">tu@email.com</a>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link">GitHub</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm" data-animate="fade-up" data-delay="0.2">
+                    <div class="form-group">
+                        <label for="name">Nombre</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Enviar mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-panel" id="cartPanel" aria-hidden="true">
+        <div class="cart-header">
+            <h2 class="cart-title">Tu carrito</h2>
+            <button type="button" class="cart-close" id="cartClose" aria-label="Cerrar carrito">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-empty" id="cartEmpty">
+            <p>Tu carrito está vacío</p>
+            <span>Agrega un servicio para empezar tu pedido.</span>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="cart-total-amount" id="cartTotal">$0</span>
+            </div>
+            <button type="button" class="btn btn-primary cart-checkout" id="cartCheckout" disabled>Enviar pedido</button>
+        </div>
+    </aside>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">A.</div>
+                <p class="footer-text">Diseñado y desarrollado con pasión</p>
+                <p class="footer-copyright">© 2025 Todos los derechos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
